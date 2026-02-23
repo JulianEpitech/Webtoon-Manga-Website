@@ -1,0 +1,561 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id                      String                  @id @default(cuid())
+  username                String                  @unique
+  email                   String                  @unique
+  password                String
+  avatar                  String?
+  role                    UserRole                @default(USER)
+  createdAt               DateTime                @default(now())
+  updatedAt               DateTime                @updatedAt
+  customAvatar            String?
+  customBanner            String?
+  selectedProfileAvatarId String?
+  selectedProfileBannerId String?
+  chapterRatings          ChapterRating[]
+  commentLikes            CommentLike[]
+  comments                Comment[]
+  dismissedNotifications  DismissedNotification[]
+  favorites               Favorite[]
+  mangaRatings            MangaRating[]
+  notifications           Notification[]
+  readingHistory          ReadingHistory[]
+  userReactions           UserReaction[]
+  xpData                  UserXP?
+  selectedProfileAvatar   ProfileAvatar?          @relation("SelectedAvatar", fields: [selectedProfileAvatarId], references: [id])
+  selectedProfileBanner   ProfileBanner?          @relation("SelectedBanner", fields: [selectedProfileBannerId], references: [id])
+
+  @@map("users")
+}
+
+model UserXP {
+  id                       String              @id @default(cuid())
+  userId                   String              @unique
+  totalXP                  Int                 @default(0)
+  currentLevel             Int                 @default(1)
+  activeTimeMinutes        Int                 @default(0)
+  lastHeartbeat            DateTime?
+  lastActiveTimeCredit     DateTime?
+  accumulatedActiveSeconds Int                 @default(0)
+  createdAt                DateTime            @default(now())
+  updatedAt                DateTime            @updatedAt
+  favoritedMangasXP        String[]
+  commentedXP              String[]
+  levelXP                  Int                 @default(0)
+  chaptersRead             ChapterReadRecord[]
+  dailyActions             DailyXPAction[]
+  user                     User                @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("user_xp")
+}
+
+model ChapterReadRecord {
+  id         String   @id @default(cuid())
+  userXPId   String
+  chapterKey String
+  readAt     DateTime @default(now())
+  xpAwarded  Boolean  @default(false)
+  userXP     UserXP   @relation(fields: [userXPId], references: [id], onDelete: Cascade)
+
+  @@unique([userXPId, chapterKey])
+  @@map("chapter_read_records")
+}
+
+model DailyXPAction {
+  id         String          @id @default(cuid())
+  userXPId   String
+  date       String
+  count      Int             @default(0)
+  actionType DailyActionType
+  userXP     UserXP          @relation(fields: [userXPId], references: [id], onDelete: Cascade)
+
+  @@unique([userXPId, actionType])
+  @@map("daily_xp_actions")
+}
+
+model Manga {
+  id                String            @id @default(cuid())
+  slug              String            @unique
+  title             String
+  description       String
+  cover             String
+  banner            String?
+  type              MangaType
+  status            MangaStatus
+  author            String
+  artist            String
+  genres            String[]
+  views             Int               @default(0)
+  pinned            Boolean           @default(false)
+  naverSourceUrl    String?
+  themeColor        String?
+  createdAt         DateTime          @default(now())
+  updatedAt         DateTime          @updatedAt
+  alternativeTitles String[]
+  isAdult           Boolean           @default(false)
+  chapterRatings    ChapterRating[]
+  chapterReactions  ChapterReaction[]
+  chapterViews      ChapterView[]
+  chapters          Chapter[]
+  comments          Comment[]
+  favorites         Favorite[]
+  mangaRatings      MangaRating[]
+  readingHistories  ReadingHistory[]
+  sliderItems       SliderManga[]
+
+  @@index([title])
+  @@index([updatedAt])
+  @@index([views])
+  @@map("mangas")
+}
+
+model Chapter {
+  id                            String         @id @default(cuid())
+  mangaId                       String
+  number                        Float
+  title                         String
+  releaseDate                   DateTime
+  thumbnail                     String?
+  views                         Int            @default(0)
+  createdAt                     DateTime       @default(now())
+  updatedAt                     DateTime       @updatedAt
+  patreonUrl                    String?
+  scheduledAt                   DateTime?
+  scheduledFreeAt               DateTime?      // When premium chapter should become free
+  scheduledFreeNotificationSent Boolean        @default(false) // Track if notification was sent when scheduledFreeAt passed
+  status                        ChapterStatus  @default(PUBLISHED)
+  type                          ChapterType    @default(NORMAL)
+  images                        ChapterImage[]
+  manga                         Manga          @relation(fields: [mangaId], references: [id], onDelete: Cascade)
+
+  @@unique([mangaId, number])
+  @@index([mangaId])
+  @@index([status])
+  @@index([releaseDate])
+  @@index([scheduledFreeAt])
+  @@map("chapters")
+}
+
+model ChapterImage {
+  id        String  @id @default(cuid())
+  chapterId String
+  order     Int
+  url       String
+  chapter   Chapter @relation(fields: [chapterId], references: [id], onDelete: Cascade)
+
+  @@unique([chapterId, order])
+  @@index([chapterId])
+  @@map("chapter_images")
+}
+
+model Comment {
+  id            String        @id @default(cuid())
+  userId        String
+  mangaSlug     String
+  chapterNumber Float?
+  content       String
+  parentId      String?
+  createdAt     DateTime      @default(now())
+  updatedAt     DateTime      @updatedAt
+  likes         CommentLike[]
+  manga         Manga         @relation(fields: [mangaSlug], references: [slug], onDelete: Cascade)
+  parent        Comment?      @relation("CommentReplies", fields: [parentId], references: [id], onDelete: Cascade)
+  replies       Comment[]     @relation("CommentReplies")
+  user          User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([mangaSlug, chapterNumber])
+  @@map("comments")
+}
+
+model CommentLike {
+  id        String   @id @default(cuid())
+  commentId String
+  userId    String
+  createdAt DateTime @default(now())
+  comment   Comment  @relation(fields: [commentId], references: [id], onDelete: Cascade)
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([commentId, userId])
+  @@map("comment_likes")
+}
+
+model Favorite {
+  id        String   @id @default(cuid())
+  userId    String
+  mangaSlug String
+  createdAt DateTime @default(now())
+  manga     Manga    @relation(fields: [mangaSlug], references: [slug], onDelete: Cascade)
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, mangaSlug])
+  @@map("favorites")
+}
+
+model MangaRating {
+  id        String   @id @default(cuid())
+  mangaSlug String
+  userId    String
+  rating    Int
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  manga     Manga    @relation(fields: [mangaSlug], references: [slug], onDelete: Cascade)
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([mangaSlug, userId])
+  @@map("manga_ratings")
+}
+
+model ChapterRating {
+  id            String   @id @default(cuid())
+  mangaSlug     String
+  chapterNumber Float
+  userId        String
+  rating        Int
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+  manga         Manga    @relation(fields: [mangaSlug], references: [slug], onDelete: Cascade)
+  user          User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([mangaSlug, chapterNumber, userId])
+  @@index([mangaSlug, chapterNumber])
+  @@map("chapter_ratings")
+}
+
+model ChapterReaction {
+  id            String         @id @default(cuid())
+  mangaSlug     String
+  chapterNumber Float
+  upvote        Int            @default(0)
+  funny         Int            @default(0)
+  love          Int            @default(0)
+  surprised     Int            @default(0)
+  angry         Int            @default(0)
+  sad           Int            @default(0)
+  updatedAt     DateTime       @updatedAt
+  manga         Manga          @relation(fields: [mangaSlug], references: [slug], onDelete: Cascade)
+  userReactions UserReaction[]
+
+  @@unique([mangaSlug, chapterNumber])
+  @@map("chapter_reactions")
+}
+
+model UserReaction {
+  id              String          @id @default(cuid())
+  userId          String
+  reactionId      String
+  reactionType    ReactionType
+  createdAt       DateTime        @default(now())
+  chapterReaction ChapterReaction @relation(fields: [reactionId], references: [id], onDelete: Cascade)
+  user            User            @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, reactionId, reactionType])
+  @@map("user_reactions")
+}
+
+model ChapterView {
+  id            String   @id @default(cuid())
+  mangaSlug     String
+  chapterNumber Float
+  count         Int      @default(0)
+  updatedAt     DateTime @updatedAt
+  manga         Manga    @relation(fields: [mangaSlug], references: [slug], onDelete: Cascade)
+
+  @@unique([mangaSlug, chapterNumber])
+  @@map("chapter_views")
+}
+
+model MangaViewLog {
+  id        String   @id @default(cuid())
+  mangaSlug String
+  viewedAt  DateTime @default(now())
+
+  @@index([mangaSlug])
+  @@index([viewedAt])
+  @@map("manga_view_logs")
+}
+
+model ReadingHistory {
+  id         String                  @id @default(cuid())
+  userId     String
+  mangaSlug  String
+  lastReadAt DateTime                @default(now())
+  manga      Manga                   @relation(fields: [mangaSlug], references: [slug], onDelete: Cascade)
+  user       User                    @relation(fields: [userId], references: [id], onDelete: Cascade)
+  chapters   ReadingHistoryChapter[]
+
+  @@unique([userId, mangaSlug])
+  @@map("reading_history")
+}
+
+model ReadingHistoryChapter {
+  id               String         @id @default(cuid())
+  readingHistoryId String
+  chapterNumber    Int
+  readAt           DateTime       @default(now())
+  lastPage         Int            @default(1)
+  progress         Int            @default(0)
+  completed        Boolean        @default(false)
+  readingHistory   ReadingHistory @relation(fields: [readingHistoryId], references: [id], onDelete: Cascade)
+
+  @@unique([readingHistoryId, chapterNumber])
+  @@map("reading_history_chapters")
+}
+
+model LevelConfig {
+  id         String  @id @default(cuid())
+  level      Int     @unique
+  xpRequired Int
+  title      String
+  tierId     String?
+  tier       Tier?   @relation(fields: [tierId], references: [id])
+
+  @@map("level_configs")
+}
+
+model Tier {
+  id         String        @id @default(cuid())
+  tierId     String        @unique
+  name       String
+  startLevel Int
+  endLevel   Int
+  startXP    Int
+  xpPerLevel Int
+  rewards    String[]
+  color      String
+  icon       String
+  levels     LevelConfig[]
+
+  @@map("tiers")
+}
+
+model XPRewardsConfig {
+  id              String @id @default("default")
+  chapterRead     Int    @default(15)
+  activeTime30min Int    @default(50)
+  addFavorite     Int    @default(10)
+  postComment     Int    @default(20)
+
+  @@map("xp_rewards_config")
+}
+
+model AntiCheatConfig {
+  id                              String @id @default("default")
+  chapterReadMinSeconds           Int    @default(120)
+  heartbeatIntervalSeconds        Int    @default(60)
+  inactivityTimeoutMinutes        Int    @default(5)
+  minTimeBetweenHeartbeatsSeconds Int    @default(55)
+
+  @@map("anti_cheat_config")
+}
+
+model Badge {
+  id             String      @id @default(cuid())
+  badgeId        String      @unique
+  name           String
+  description    String
+  icon           String
+  conditionType  String
+  conditionValue String
+  rarity         BadgeRarity
+
+  @@map("badges")
+}
+
+model RarityColor {
+  id     String      @id @default(cuid())
+  rarity BadgeRarity @unique
+  color  String
+
+  @@map("rarity_colors")
+}
+
+model Slider {
+  id     String        @id @default(cuid())
+  order  Int           @default(0)
+  mangas SliderManga[]
+
+  @@map("sliders")
+}
+
+model SliderManga {
+  id        String @id @default(cuid())
+  sliderId  String
+  mangaSlug String
+  order     Int    @default(0)
+  manga     Manga  @relation(fields: [mangaSlug], references: [slug], onDelete: Cascade)
+  slider    Slider @relation(fields: [sliderId], references: [id], onDelete: Cascade)
+
+  @@unique([sliderId, mangaSlug])
+  @@map("slider_mangas")
+}
+
+model Banner {
+  id       String @id @default(cuid())
+  imageUrl String
+  link     String
+  title    String
+  subtitle String
+  category String
+  order    Int    @default(0)
+
+  @@map("banners")
+}
+
+model AppSettings {
+  id       String @id @default("default")
+  settings Json
+
+  @@map("app_settings")
+}
+
+model Genre {
+  id        String   @id @default(cuid())
+  name      String   @unique
+  createdAt DateTime @default(now())
+
+  @@map("genres")
+}
+
+model HiddenDefaultGenre {
+  id        String   @id @default(cuid())
+  name      String   @unique
+  deletedAt DateTime @default(now())
+
+  @@map("hidden_default_genres")
+}
+
+model FooterPage {
+  id        String   @id @default(cuid())
+  slug      String   @unique
+  title     String
+  content   String
+  order     Int      @default(0)
+  isVisible Boolean  @default(true)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@map("footer_pages")
+}
+
+model Notification {
+  id            String           @id @default(cuid())
+  userId        String
+  type          NotificationType
+  mangaSlug     String
+  mangaTitle    String
+  mangaCover    String
+  chapterNumber Float
+  chapterTitle  String?
+  read          Boolean          @default(false)
+  createdAt     DateTime         @default(now())
+  isPremium     Boolean          @default(false)
+  patreonUrl    String?
+  user          User             @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, mangaSlug, chapterNumber])
+  @@index([userId, read])
+  @@index([userId, createdAt])
+  @@map("notifications")
+}
+
+model DismissedNotification {
+  id            String   @id @default(cuid())
+  userId        String
+  mangaSlug     String
+  chapterNumber Float
+  dismissedAt   DateTime @default(now())
+  user          User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, mangaSlug, chapterNumber])
+  @@map("dismissed_notifications")
+}
+
+model ProfileBanner {
+  id            String      @id @default(cuid())
+  name          String
+  imageUrl      String
+  requiredLevel Int         @default(1)
+  createdAt     DateTime    @default(now())
+  rarity        BadgeRarity @default(common)
+  isDefault     Boolean     @default(false)
+  users         User[]      @relation("SelectedBanner")
+
+  @@map("profile_banners")
+}
+
+model ProfileAvatar {
+  id            String      @id @default(cuid())
+  name          String
+  imageUrl      String
+  requiredLevel Int         @default(1)
+  createdAt     DateTime    @default(now())
+  rarity        BadgeRarity @default(common)
+  isDefault     Boolean     @default(false)
+  users         User[]      @relation("SelectedAvatar")
+
+  @@map("profile_avatars")
+}
+
+enum UserRole {
+  USER
+  ADMIN
+}
+
+enum DailyActionType {
+  FAVORITES
+  COMMENTS
+}
+
+enum MangaType {
+  manga
+  webtoon
+}
+
+enum MangaStatus {
+  ongoing
+  completed
+  hiatus
+}
+
+enum ChapterStatus {
+  PUBLISHED
+  SCHEDULED
+  DRAFT
+  ARCHIVED
+}
+
+enum ChapterType {
+  NORMAL
+  PREMIUM
+}
+
+enum ReactionType {
+  upvote
+  funny
+  love
+  surprised
+  angry
+  sad
+}
+
+enum BadgeRarity {
+  common
+  uncommon
+  rare
+  epic
+  legendary
+  mythic
+}
+
+enum NotificationType {
+  NEW_CHAPTER
+  CHAPTER_NOW_FREE
+}

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "1",
+    "username": "admin",
+    "email": "admin@rimuscans.com",
+    "password": "$2b$10$8Z6LeUQODwhh9zybvmlxseEXaVSR9kGCF5qNBgo6dTkaws0hcWMvO",
+    "avatar": null,
+    "role": "admin",
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "mj93alreskyri7x1er",
+    "username": "Jupix",
+    "email": "cacapipi@rimu.com",
+    "password": "$2b$10$.obwqDcDCqKuXViiVZt/cO2a9mV6woFgCixrOGlc9vAsDgytVxYYa",
+    "role": "user",
+    "createdAt": "2025-12-16T21:23:23.690Z",
+    "updatedAt": "2025-12-16T21:23:23.690Z"
+  },
+  {
+    "id": "mjc1fz8q32bpfhplehk",
+    "username": "Rimu",
+    "email": "pipicaca@rimu.com",
+    "password": "$2b$10$3wjVvk94DOjgWkch3B1N5.t3CUBuLMfPXCVR4sc67OPKn5naDPlji",
+    "role": "user",
+    "createdAt": "2025-12-18T22:54:53.738Z",
+    "updatedAt": "2025-12-18T22:54:53.738Z"
+  },
+  {
+    "id": "mjc2dexsbybmhzcslsv",
+    "username": "Cloud",
+    "email": "cloud@rimu.com",
+    "password": "$2b$10$SyG4ldAq7GDlP3UPX3e5HOSyEBf0oQmZpkQsZzqG6xllx/hJICttC",
+    "role": "user",
+    "createdAt": "2025-12-18T23:20:53.728Z",
+    "updatedAt": "2025-12-18T23:20:53.728Z"
+  }
+]

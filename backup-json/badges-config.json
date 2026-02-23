@@ -1,0 +1,147 @@
+{
+  "badges": [
+    {
+      "id": "first-chapter",
+      "name": "Premier Pas",
+      "description": "Lire votre premier chapitre",
+      "icon": "book",
+      "condition": { "type": "chapters_read", "value": 1 },
+      "rarity": "common"
+    },
+    {
+      "id": "bookworm-10",
+      "name": "Lecteur Assidu",
+      "description": "Lire 10 chapitres",
+      "icon": "books",
+      "condition": { "type": "chapters_read", "value": 10 },
+      "rarity": "common"
+    },
+    {
+      "id": "bookworm-50",
+      "name": "Devoreur de Pages",
+      "description": "Lire 50 chapitres",
+      "icon": "flame",
+      "condition": { "type": "chapters_read", "value": 50 },
+      "rarity": "uncommon"
+    },
+    {
+      "id": "bookworm-100",
+      "name": "Bibliophile",
+      "description": "Lire 100 chapitres",
+      "icon": "library",
+      "condition": { "type": "chapters_read", "value": 100 },
+      "rarity": "rare"
+    },
+    {
+      "id": "bookworm-500",
+      "name": "Archiviste Supreme",
+      "description": "Lire 500 chapitres",
+      "icon": "crown",
+      "condition": { "type": "chapters_read", "value": 500 },
+      "rarity": "legendary"
+    },
+    {
+      "id": "time-1h",
+      "name": "Pause Lecture",
+      "description": "Passer 1 heure sur le site",
+      "icon": "clock",
+      "condition": { "type": "active_time", "value": 60 },
+      "rarity": "common"
+    },
+    {
+      "id": "time-5h",
+      "name": "Marathon Manga",
+      "description": "Passer 5 heures sur le site",
+      "icon": "hourglass",
+      "condition": { "type": "active_time", "value": 300 },
+      "rarity": "uncommon"
+    },
+    {
+      "id": "time-24h",
+      "name": "Nuit Blanche",
+      "description": "Passer 24 heures sur le site",
+      "icon": "moon",
+      "condition": { "type": "active_time", "value": 1440 },
+      "rarity": "rare"
+    },
+    {
+      "id": "time-100h",
+      "name": "Addiction Totale",
+      "description": "Passer 100 heures sur le site",
+      "icon": "infinity",
+      "condition": { "type": "active_time", "value": 6000 },
+      "rarity": "legendary"
+    },
+    {
+      "id": "level-5",
+      "name": "Apprenti",
+      "description": "Atteindre le niveau 5",
+      "icon": "star",
+      "condition": { "type": "level", "value": 5 },
+      "rarity": "common"
+    },
+    {
+      "id": "level-10",
+      "name": "Expert",
+      "description": "Atteindre le niveau 10",
+      "icon": "medal",
+      "condition": { "type": "level", "value": 10 },
+      "rarity": "uncommon"
+    },
+    {
+      "id": "level-15",
+      "name": "Maitre",
+      "description": "Atteindre le niveau 15",
+      "icon": "trophy",
+      "condition": { "type": "level", "value": 15 },
+      "rarity": "rare"
+    },
+    {
+      "id": "level-20",
+      "name": "Legende",
+      "description": "Atteindre le niveau 20",
+      "icon": "gem",
+      "condition": { "type": "level", "value": 20 },
+      "rarity": "legendary"
+    },
+    {
+      "id": "xp-1000",
+      "name": "Collectionneur d'XP",
+      "description": "Accumuler 1000 XP",
+      "icon": "sparkles",
+      "condition": { "type": "total_xp", "value": 1000 },
+      "rarity": "common"
+    },
+    {
+      "id": "xp-10000",
+      "name": "XP Millionaire",
+      "description": "Accumuler 10,000 XP",
+      "icon": "zap",
+      "condition": { "type": "total_xp", "value": 10000 },
+      "rarity": "uncommon"
+    },
+    {
+      "id": "xp-50000",
+      "name": "XP Magnat",
+      "description": "Accumuler 50,000 XP",
+      "icon": "diamond",
+      "condition": { "type": "total_xp", "value": 50000 },
+      "rarity": "rare"
+    },
+    {
+      "id": "early-adopter",
+      "name": "Early Adopter",
+      "description": "Faire partie des premiers membres",
+      "icon": "rocket",
+      "condition": { "type": "special", "value": "early_adopter" },
+      "rarity": "legendary"
+    }
+  ],
+  "rarityColors": {
+    "common": "#9CA3AF",
+    "uncommon": "#22C55E",
+    "rare": "#3B82F6",
+    "epic": "#A855F7",
+    "legendary": "#F59E0B"
+  }
+}

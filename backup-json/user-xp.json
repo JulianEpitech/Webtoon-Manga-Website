@@ -1,0 +1,145 @@
+{
+  "1": {
+    "odysId": "1",
+    "totalXP": 365,
+    "currentLevel": 1,
+    "chaptersRead": [
+      {
+        "chapterKey": "the-demon-king-overrun-by-heroes-6",
+        "readAt": "2025-12-18T22:09:32.274Z",
+        "xpAwarded": true
+      }
+    ],
+    "activeTimeMinutes": 30,
+    "lastHeartbeat": null,
+    "lastActiveTimeCredit": "2025-12-18T22:24:53.147Z",
+    "accumulatedActiveSeconds": 1773,
+    "createdAt": "2025-12-18T21:54:11.746Z",
+    "updatedAt": "2025-12-18T23:49:11.565Z",
+    "dailyComments": {
+      "date": "2025-12-19",
+      "count": 0
+    },
+    "dailyFavorites": {
+      "date": "2025-12-19",
+      "count": 0
+    },
+    "favoritedMangasXP": [
+      "the-demon-king-overrun-by-heroes",
+      "reincarnators-stream",
+      "testtt",
+      "tower-of-god"
+    ],
+    "commentedXP": [
+      "tower-of-god-7",
+      "solo-leveling-1",
+      "solo-leveling-2",
+      "solo-leveling-3"
+    ]
+  },
+  "mj93alreskyri7x1er": {
+    "odysId": "mj93alreskyri7x1er",
+    "totalXP": 90,
+    "currentLevel": 1,
+    "chaptersRead": [],
+    "activeTimeMinutes": 0,
+    "lastHeartbeat": "2025-12-18T22:53:58.523Z",
+    "lastActiveTimeCredit": null,
+    "accumulatedActiveSeconds": 722,
+    "createdAt": "2025-12-18T22:42:51.665Z",
+    "updatedAt": "2025-12-18T22:53:58.523Z",
+    "favoritedMangasXP": [
+      "testtt",
+      "reincarnators-stream",
+      "the-demon-king-overrun-by-heroes"
+    ],
+    "dailyFavorites": {
+      "date": "2025-12-19",
+      "count": 0
+    },
+    "commentedXP": [
+      "solo-leveling-rag",
+      "solo-leveling-rag-1",
+      "testtt-50"
+    ],
+    "dailyComments": {
+      "date": "2025-12-19",
+      "count": 0
+    }
+  },
+  "mjc1fz8q32bpfhplehk": {
+    "odysId": "mjc1fz8q32bpfhplehk",
+    "totalXP": 60,
+    "currentLevel": 1,
+    "chaptersRead": [],
+    "activeTimeMinutes": 0,
+    "lastHeartbeat": "2025-12-18T23:08:51.686Z",
+    "lastActiveTimeCredit": null,
+    "accumulatedActiveSeconds": 889,
+    "createdAt": "2025-12-18T22:54:53.809Z",
+    "updatedAt": "2025-12-18T23:08:51.686Z",
+    "favoritedMangasXP": [
+      "testtt",
+      "reincarnators-stream",
+      "the-demon-king-overrun-by-heroes",
+      "tower-of-god",
+      "one-piece",
+      "solo-leveling"
+    ],
+    "dailyFavorites": {
+      "date": "2025-12-19",
+      "count": 3
+    }
+  },
+  "mjc2dexsbybmhzcslsv": {
+    "odysId": "mjc2dexsbybmhzcslsv",
+    "totalXP": 20000,
+    "currentLevel": 40,
+    "chaptersRead": [
+      {
+        "chapterKey": "reincarnators-stream-3",
+        "readAt": "2025-12-18T23:29:59.170Z",
+        "xpAwarded": true
+      },
+      {
+        "chapterKey": "tower-of-god-7",
+        "readAt": "2025-12-18T23:38:59.331Z",
+        "xpAwarded": true
+      },
+      {
+        "chapterKey": "reincarnators-stream-2",
+        "readAt": "2025-12-18T23:48:24.423Z",
+        "xpAwarded": true
+      },
+      {
+        "chapterKey": "reincarnators-stream-1",
+        "readAt": "2025-12-18T23:51:06.068Z",
+        "xpAwarded": true
+      }
+    ],
+    "activeTimeMinutes": 30,
+    "lastHeartbeat": "2025-12-19T00:35:17.558Z",
+    "lastActiveTimeCredit": "2025-12-18T23:50:51.208Z",
+    "accumulatedActiveSeconds": 1129,
+    "createdAt": "2025-12-18T23:20:53.774Z",
+    "updatedAt": "2025-12-19T00:35:17.558Z",
+    "favoritedMangasXP": [
+      "testtt",
+      "reincarnators-stream",
+      "the-demon-king-overrun-by-heroes"
+    ],
+    "dailyFavorites": {
+      "date": "2025-12-19",
+      "count": 3
+    },
+    "commentedXP": [
+      "solo-leveling-rag",
+      "solo-leveling-rag-1",
+      "testtt"
+    ],
+    "dailyComments": {
+      "date": "2025-12-19",
+      "count": 3
+    }
+  }
+}

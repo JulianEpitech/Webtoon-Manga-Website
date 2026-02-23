@@ -1,0 +1,2101 @@
+[
+  {
+    "id": "1",
+    "slug": "solo-leveling",
+    "title": "Solo Leveling",
+    "description": "Dans un monde ou des portails connectent notre realite a un monde rempli de monstres, des chasseurs dotes de pouvoirs speciaux combattent ces creatures. Sung Jin-Woo, considere comme le chasseur le plus faible de rang E, decouvre un donjon cache avec des regles speciales. Apres avoir frole la mort, il obtient un mysterieux systeme qui lui permet de devenir plus fort sans limites.",
+    "cover": "/covers/solo-leveling.svg",
+    "banner": "/banners/solo-leveling.svg",
+    "type": "webtoon",
+    "status": "completed",
+    "author": "Chugong",
+    "artist": "DUBU (REDICE Studio)",
+    "genres": [
+      "Action",
+      "Aventure",
+      "Fantasy",
+      "Surnaturel"
+    ],
+    "chapters": [
+      {
+        "number": 1,
+        "title": "Le chasseur le plus faible",
+        "releaseDate": "2024-01-15",
+        "images": [
+          "/chapters/solo-leveling/1/01.svg",
+          "/chapters/solo-leveling/1/02.svg",
+          "/chapters/solo-leveling/1/03.svg"
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Le donjon secret",
+        "releaseDate": "2024-01-22",
+        "images": [
+          "/chapters/solo-leveling/2/01.svg",
+          "/chapters/solo-leveling/2/02.svg",
+          "/chapters/solo-leveling/2/03.svg"
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Le systeme",
+        "releaseDate": "2024-01-29",
+        "images": [
+          "/chapters/solo-leveling/3/01.svg",
+          "/chapters/solo-leveling/3/02.svg",
+          "/chapters/solo-leveling/3/03.svg"
+        ]
+      }
+    ],
+    "views": 125000,
+    "createdAt": "2024-01-15",
+    "updatedAt": "2024-01-29"
+  },
+  {
+    "id": "2",
+    "slug": "tower-of-god",
+    "title": "Tower of God",
+    "description": "Que feriez-vous pour tout obtenir ? Richesse, pouvoir, gloire... Tout ce que vous desirez se trouve au sommet de la Tour. Bam, un jeune garcon qui a vecu toute sa vie dans les tenebres sous la Tour, entre dans celle-ci pour retrouver son amie Rachel qui a decide de la gravir.",
+    "cover": "/covers/tower-of-god.svg",
+    "banner": "/banners/tower-of-god.svg",
+    "type": "webtoon",
+    "status": "ongoing",
+    "author": "SIU",
+    "artist": "SIU",
+    "genres": [
+      "Action",
+      "Aventure",
+      "Fantasy",
+      "Mystere"
+    ],
+    "chapters": [
+      {
+        "number": 1,
+        "title": "L'entree dans la Tour",
+        "releaseDate": "2024-02-01",
+        "images": [
+          "/chapters/tower-of-god/1/01.svg",
+          "/chapters/tower-of-god/1/02.svg",
+          "/chapters/tower-of-god/1/03.svg"
+        ],
+        "thumbnail": "https://image-comic.pstatic.net/webtoon/845456/1/thumbnail_202x120_b3c13305-41c2-4e5d-b606-bed9e46d6f2d.jpg"
+      },
+      {
+        "number": 2,
+        "title": "Le premier test",
+        "releaseDate": "2024-02-08",
+        "images": [
+          "/chapters/tower-of-god/2/01.svg",
+          "/chapters/tower-of-god/2/02.svg",
+          "/chapters/tower-of-god/2/03.svg"
+        ],
+        "thumbnail": "https://image-comic.pstatic.net/webtoon/845456/2/thumbnail_202x120_a67f14f4-a848-4429-b815-606b8ce4bdd4.jpg"
+      },
+      {
+        "number": 3,
+        "title": "Headon",
+        "releaseDate": "2024-02-15",
+        "images": [
+          "/chapters/tower-of-god/3/01.svg",
+          "/chapters/tower-of-god/3/02.svg",
+          "/chapters/tower-of-god/3/03.svg"
+        ],
+        "thumbnail": "https://image-comic.pstatic.net/webtoon/845456/3/thumbnail_202x120_7d811bcb-d067-491a-bdac-1989844ece33.jpg"
+      },
+      {
+        "number": 4,
+        "title": "La montee",
+        "releaseDate": "2024-02-22",
+        "images": [
+          "/chapters/tower-of-god/4/01.svg",
+          "/chapters/tower-of-god/4/02.svg",
+          "/chapters/tower-of-god/4/03.svg"
+        ],
+        "thumbnail": "https://image-comic.pstatic.net/webtoon/845456/4/thumbnail_202x120_59e9c0f6-3e8b-4d8c-93ee-29b61f64fbbe.jpg"
+      },
+      {
+        "number": 5,
+        "title": "Chapitre 5",
+        "releaseDate": "2025-12-16T04:55:19.881Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/tower-of-god/chapters/5/001.jpg"
+          }
+        ],
+        "thumbnail": "https://image-comic.pstatic.net/webtoon/845456/5/thumbnail_202x120_2c4887db-4d51-4bb1-8c57-95020d50b107.jpg"
+      },
+      {
+        "number": 6,
+        "title": "Chapitre 6",
+        "releaseDate": "2025-12-16T04:55:38.218Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/tower-of-god/chapters/6/001.jpg"
+          }
+        ],
+        "thumbnail": "https://image-comic.pstatic.net/webtoon/845456/6/thumbnail_202x120_9002a510-e52a-471b-a23d-1742b32eec00.jpg"
+      },
+      {
+        "number": 7,
+        "title": "Chapitre 7",
+        "releaseDate": "2025-12-16T16:20:08.347Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/tower-of-god/chapters/7/001.jpg"
+          }
+        ],
+        "thumbnail": "https://image-comic.pstatic.net/webtoon/845456/7/thumbnail_202x120_b076f205-daa2-4dfa-9f50-0aa04437e9e2.jpg"
+      }
+    ],
+    "views": 98000,
+    "createdAt": "2024-02-01",
+    "updatedAt": "2025-12-16T16:20:08.347Z",
+    "naverSourceUrl": "https://comic.naver.com/webtoon/list?titleId=845456&tab=wed"
+  },
+  {
+    "id": "3",
+    "slug": "one-piece",
+    "title": "One Piece",
+    "description": "Gol D. Roger, le legendaire Roi des Pirates, a cache son tresor quelque part dans le monde avant son execution. Monkey D. Luffy, un jeune pirate avec un corps elastique apres avoir mange un Fruit du Demon, part a l'aventure pour trouver le One Piece et devenir le nouveau Roi des Pirates.",
+    "cover": "/uploads/covers/b6eb1dda-40c1-4153-bd86-8e200ddaecbf.jpg",
+    "banner": "/uploads/banners/647aa073-bd74-4709-b7ac-8a07756a4c3c.jpg",
+    "type": "manga",
+    "status": "ongoing",
+    "author": "Eiichiro Oda",
+    "artist": "Eiichiro Oda",
+    "genres": [
+      "Action",
+      "Aventure",
+      "Comedie",
+      "Fantasy"
+    ],
+    "chapters": [
+      {
+        "number": 1,
+        "title": "Romance Dawn",
+        "releaseDate": "2024-03-01",
+        "images": [
+          "/chapters/one-piece/1/01.svg",
+          "/chapters/one-piece/1/02.svg",
+          "/chapters/one-piece/1/03.svg"
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Le Chapeau de Paille",
+        "releaseDate": "2024-03-08",
+        "images": [
+          "/chapters/one-piece/2/01.svg",
+          "/chapters/one-piece/2/02.svg",
+          "/chapters/one-piece/2/03.svg"
+        ]
+      }
+    ],
+    "views": 250000,
+    "createdAt": "2024-03-01",
+    "updatedAt": "2025-12-16T03:20:29.778Z"
+  },
+  {
+    "id": "mj7sjp0u4yfrd9wagft",
+    "title": "Reincarnator’s Stream",
+    "slug": "reincarnators-stream",
+    "cover": "https://poseidon-scans.com/api/covers/reincarnators-stream.webp",
+    "banner": "https://www.shutterstock.com/shutterstock/videos/1010951525/thumb/1.jpg?ip=x480",
+    "description": "Par le studio à l’origine de < The Bastard of Swordborne > et < The Divine Demon's Grand Ascension >! et du même auteur que < Leveling With The Gods >.",
+    "author": "test",
+    "artist": "test1",
+    "status": "ongoing",
+    "type": "webtoon",
+    "genres": [
+      "Systeme",
+      "Action",
+      "Magie",
+      "Regression",
+      "Génie",
+      "Fantaisie",
+      "Combat",
+      "Aventure"
+    ],
+    "rating": 0,
+    "views": 0,
+    "chapters": [
+      {
+        "id": "mj7sjp0udi96ig6scs7",
+        "number": 1,
+        "title": "Chapitre 1",
+        "releaseDate": "2025-12-15T23:33:48.590Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiur0ndt01rv0jmzd5wcg7dg/d5dd065a-fdc4-4ec0-81db-2d874ba5a19a"
+          },
+          {
+            "order": 2,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiur0ndt01rv0jmzd5wcg7dg/72f3b375-b9fe-450f-b486-5f76774a9046"
+          },
+          {
+            "order": 3,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiur0ndt01rv0jmzd5wcg7dg/b381d24d-a0b4-41a1-bb9b-1b7eb976cd61"
+          },
+          {
+            "order": 4,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiur0ndt01rv0jmzd5wcg7dg/0290bc3e-3e17-4426-bdfa-6ba6bb0f6555"
+          },
+          {
+            "order": 5,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiur0ndt01rv0jmzd5wcg7dg/60214dd9-9c2f-4193-bd60-419392282d11"
+          },
+          {
+            "order": 6,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiur0ndt01rv0jmzd5wcg7dg/751ebac8-ba89-4d1d-9336-9f90262312e0"
+          },
+          {
+            "order": 7,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiur0ndt01rv0jmzd5wcg7dg/b50bd536-60b4-49cd-a8a7-3384a72dc639"
+          },
+          {
+            "order": 8,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiur0ndt01rv0jmzd5wcg7dg/0ee5ba6c-c792-4765-8e07-5b3282c702d2"
+          },
+          {
+            "order": 9,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiur0ndt01rv0jmzd5wcg7dg/d52ef403-665e-4d69-acf2-296749f64fb2"
+          },
+          {
+            "order": 10,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiur0ndt01rv0jmzd5wcg7dg/7e70cb1e-e9fe-4d7b-9c52-e4817e28ab79"
+          },
+          {
+            "order": 11,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiur0ndt01rv0jmzd5wcg7dg/e233f342-7600-45fc-b7a7-25992c61923d"
+          },
+          {
+            "order": 12,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiur0ndt01rv0jmzd5wcg7dg/ccab114d-ddd8-49f6-88f2-454d2e9f70b9"
+          },
+          {
+            "order": 13,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiur0ndt01rv0jmzd5wcg7dg/7db75099-a6c4-4036-bd40-2888895b51f1"
+          },
+          {
+            "order": 14,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiur0ndt01rv0jmzd5wcg7dg/a0eda233-6cb2-4090-bb9a-902642e1c249"
+          },
+          {
+            "order": 15,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiur0ndt01rv0jmzd5wcg7dg/3ce83e69-7bb5-4f54-84ce-1346be1c074f"
+          },
+          {
+            "order": 16,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiur0ndt01rv0jmzd5wcg7dg/466ab0ee-04d6-4a2d-a052-a6d425ff554c"
+          },
+          {
+            "order": 17,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiur0ndt01rv0jmzd5wcg7dg/3f72e1b1-ff86-4bb0-a2bd-20ef9bbaefd7"
+          },
+          {
+            "order": 18,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiur0ndt01rv0jmzd5wcg7dg/d2b31a12-091c-456d-866f-0f1c338a7399"
+          },
+          {
+            "order": 19,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiur0ndt01rv0jmzd5wcg7dg/238e94c3-efe7-45b4-a661-df1bd4d73209"
+          },
+          {
+            "order": 20,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiur0ndt01rv0jmzd5wcg7dg/9a2a0830-f25e-4e5e-8840-a12c71861aae"
+          },
+          {
+            "order": 21,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiur0ndt01rv0jmzd5wcg7dg/3f31e140-9b84-4d78-a316-2faea02aac01"
+          }
+        ]
+      },
+      {
+        "id": "mj7sjp0uo1kjetj30de",
+        "number": 2,
+        "title": "Chapitre 2",
+        "releaseDate": "2025-12-15T23:33:48.590Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiv8qfah01vu0jmz9wpu0s1y/d49c41bb-25ca-4f78-b116-9862bf1f6660"
+          },
+          {
+            "order": 2,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiv8qfah01vu0jmz9wpu0s1y/1aa8834b-d8af-4fc2-8837-79d14381c6af"
+          },
+          {
+            "order": 3,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiv8qfah01vu0jmz9wpu0s1y/b6ceef08-8b07-436f-bf9a-d4e3327e59dd"
+          },
+          {
+            "order": 4,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiv8qfah01vu0jmz9wpu0s1y/b5d062a3-187a-4d52-88c8-a849e0aeff3a"
+          },
+          {
+            "order": 5,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiv8qfah01vu0jmz9wpu0s1y/82ed68cc-a690-4d37-9fc1-a874319ae0c3"
+          },
+          {
+            "order": 6,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiv8qfah01vu0jmz9wpu0s1y/378af879-e402-4e99-92d4-55f165b40f98"
+          },
+          {
+            "order": 7,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiv8qfah01vu0jmz9wpu0s1y/8e24c23e-331e-4eb8-8e00-fca6655f8f0e"
+          },
+          {
+            "order": 8,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiv8qfah01vu0jmz9wpu0s1y/ef5721d9-0a47-450f-aee4-2cadea5fc2f5"
+          },
+          {
+            "order": 9,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiv8qfah01vu0jmz9wpu0s1y/1048bcdc-2446-4410-b3aa-abe56f6b8166"
+          },
+          {
+            "order": 10,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiv8qfah01vu0jmz9wpu0s1y/c789ba0c-84e9-4e4f-a1d5-b5cff17da674"
+          },
+          {
+            "order": 11,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiv8qfah01vu0jmz9wpu0s1y/71f434b2-4e44-4b47-8b06-603f61a3c99b"
+          },
+          {
+            "order": 12,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiv8qfah01vu0jmz9wpu0s1y/d93de153-3972-490f-b25c-998acdb6e3a2"
+          },
+          {
+            "order": 13,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiv8qfah01vu0jmz9wpu0s1y/4484559e-612f-46ec-9df5-0b249dfa09b0"
+          },
+          {
+            "order": 14,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiv8qfah01vu0jmz9wpu0s1y/a6427a6a-d087-4719-8d51-9d2245e3da15"
+          },
+          {
+            "order": 15,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiv8qfah01vu0jmz9wpu0s1y/573a6315-1591-4f9f-be8f-48d63839a834"
+          },
+          {
+            "order": 16,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiv8qfah01vu0jmz9wpu0s1y/8d3f19c2-703f-43e4-9b11-91b23c36a9bb"
+          },
+          {
+            "order": 17,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiv8qfah01vu0jmz9wpu0s1y/1d444895-b6a3-4c55-acf0-ff598ca8f566"
+          },
+          {
+            "order": 18,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiv8qfah01vu0jmz9wpu0s1y/e180d61d-72c3-4743-b5da-89e5365865aa"
+          },
+          {
+            "order": 19,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiv8qfah01vu0jmz9wpu0s1y/0590fe17-787f-4575-8e07-d5beb1c84e5b"
+          },
+          {
+            "order": 20,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiv8qfah01vu0jmz9wpu0s1y/d369d5dd-2329-4cd4-8dbc-6270cdf7be75"
+          },
+          {
+            "order": 21,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiv8qfah01vu0jmz9wpu0s1y/a4a8689d-42c3-435e-b5f8-92caa9329903"
+          },
+          {
+            "order": 22,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiv8qfah01vu0jmz9wpu0s1y/d792badd-e63e-4619-914e-6fe45d13c40c"
+          },
+          {
+            "order": 23,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiv8qfah01vu0jmz9wpu0s1y/1a3be581-e8ec-4450-8ef0-efed71107036"
+          },
+          {
+            "order": 24,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiv8qfah01vu0jmz9wpu0s1y/8760a335-c6f1-4419-99df-f22f6bc619c2"
+          },
+          {
+            "order": 25,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiv8qfah01vu0jmz9wpu0s1y/78d012a2-37fe-4e6a-995a-0aebb76c55c0"
+          },
+          {
+            "order": 26,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiv8qfah01vu0jmz9wpu0s1y/4b2a5432-22f6-4d38-9ed9-b20423a799b9"
+          },
+          {
+            "order": 27,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiv8qfah01vu0jmz9wpu0s1y/9c4b5238-79db-433d-990f-b18522d9cbeb"
+          },
+          {
+            "order": 28,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiv8qfah01vu0jmz9wpu0s1y/f1ab2e58-00d6-4093-937f-396d3faf2397"
+          },
+          {
+            "order": 29,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmiv8qfah01vu0jmz9wpu0s1y/f9237f14-8b52-4f9c-af60-16d9d680a44d"
+          }
+        ]
+      },
+      {
+        "id": "mj7sjp0us2d8oz5e7b9",
+        "number": 3,
+        "title": "Chapitre 3",
+        "releaseDate": "2025-12-15T23:33:48.590Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmj0jbz0201ca0jmzgir5burx/47eff004-8529-4952-9a0c-5b2ea29cd6cc"
+          },
+          {
+            "order": 2,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmj0jbz0201ca0jmzgir5burx/92da6e1a-b59e-465b-ab3e-288e4a77bcba"
+          },
+          {
+            "order": 3,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmj0jbz0201ca0jmzgir5burx/91796762-7888-4eb5-bbb3-6c779a21b940"
+          },
+          {
+            "order": 4,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmj0jbz0201ca0jmzgir5burx/6525d3f1-fa5c-4015-8ebc-24b3e9f91a40"
+          },
+          {
+            "order": 5,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmj0jbz0201ca0jmzgir5burx/f2099c88-bab6-4cbf-851a-5dfee74e2d2a"
+          },
+          {
+            "order": 6,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmj0jbz0201ca0jmzgir5burx/37a8bd3c-6b19-46c0-b564-11caa86f94ec"
+          },
+          {
+            "order": 7,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmj0jbz0201ca0jmzgir5burx/7b9c14e1-1529-4f47-abce-35e3f223defa"
+          },
+          {
+            "order": 8,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmj0jbz0201ca0jmzgir5burx/0b5f11e4-93f6-4482-922d-f6480cec3741"
+          },
+          {
+            "order": 9,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmj0jbz0201ca0jmzgir5burx/457449e2-8e72-405e-82d5-5d0040ee4bc8"
+          },
+          {
+            "order": 10,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmj0jbz0201ca0jmzgir5burx/744ae648-ee5e-4c85-b599-c612eb7a9bf1"
+          },
+          {
+            "order": 11,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmj0jbz0201ca0jmzgir5burx/5ef08ae2-ad37-4814-830a-31e0bf12bb94"
+          },
+          {
+            "order": 12,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmj0jbz0201ca0jmzgir5burx/ed6e2eb0-d234-45e6-82c7-859d0ef3f7f6"
+          },
+          {
+            "order": 13,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmj0jbz0201ca0jmzgir5burx/824bf4e4-27df-49f1-8d88-2215d34a6352"
+          },
+          {
+            "order": 14,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmj0jbz0201ca0jmzgir5burx/157679bb-32fb-4d12-a018-c26af9a29031"
+          },
+          {
+            "order": 15,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmj0jbz0201ca0jmzgir5burx/4496b88b-6a86-4ec6-a38f-aaebf31508dd"
+          },
+          {
+            "order": 16,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmj0jbz0201ca0jmzgir5burx/28b1c377-03ed-4c9f-bb53-fb206b65199d"
+          },
+          {
+            "order": 17,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmj0jbz0201ca0jmzgir5burx/bea5b3a7-28e4-451c-a23f-77210fe2125a"
+          },
+          {
+            "order": 18,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmj0jbz0201ca0jmzgir5burx/678fa1cb-416d-48fc-a943-578b8e041879"
+          },
+          {
+            "order": 19,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmj0jbz0201ca0jmzgir5burx/d1984ff0-1d86-4d25-bd68-26f2baf18a7d"
+          },
+          {
+            "order": 20,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmj0jbz0201ca0jmzgir5burx/95eb2ee2-09c5-4956-a1d2-242cd5ef1aef"
+          },
+          {
+            "order": 21,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmj0jbz0201ca0jmzgir5burx/a3264e23-1e1d-4f1b-ba45-0c8617241083"
+          },
+          {
+            "order": 22,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmj0jbz0201ca0jmzgir5burx/b62de16c-8694-40d1-a455-79216cb8f471"
+          },
+          {
+            "order": 23,
+            "url": "https://poseidon-scans.com/api/chapters/reincarnators-stream/cmj0jbz0201ca0jmzgir5burx/3810753b-9ab2-4858-88ec-890cc259b46f"
+          }
+        ]
+      }
+    ],
+    "createdAt": "2025-12-15T23:34:45.870Z",
+    "updatedAt": "2025-12-17T23:44:39.706Z",
+    "themeColor": "#ff8800"
+  },
+  {
+    "id": "mj817nmndu9f4qtkf9m",
+    "title": "The Demon King Overrun by Heroes",
+    "slug": "the-demon-king-overrun-by-heroes",
+    "cover": "/uploads/mangas/the-demon-king-overrun-by-heroes/cover.webp",
+    "banner": "/uploads/mangas/the-demon-king-overrun-by-heroes/cover.webp",
+    "description": "[Par le Studio qui vous a proposé Surviving The Game as a Barbarian>, et ] « J’ai fidèlement suivi le « Manuel du roi démon », pour finir tué par les héros. Tu veux dire que ma tour et moi n’étions qu’un terrain de chasse taillé sur mesure pour eux ?",
+    "author": "REDICE",
+    "artist": "REDCIE",
+    "status": "completed",
+    "type": "webtoon",
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Aventure"
+    ],
+    "rating": 0,
+    "views": 0,
+    "chapters": [
+      {
+        "id": "mj817nmnhgu4oploum",
+        "number": 1,
+        "title": "Chapitre 1",
+        "releaseDate": "2025-12-16T03:35:20.976Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/1/001.jpg"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/1/002.jpg"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/1/003.jpg"
+          },
+          {
+            "order": 4,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/1/004.jpg"
+          },
+          {
+            "order": 5,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/1/005.jpg"
+          },
+          {
+            "order": 6,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/1/006.jpg"
+          },
+          {
+            "order": 7,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/1/007.jpg"
+          },
+          {
+            "order": 8,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/1/008.jpg"
+          },
+          {
+            "order": 9,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/1/009.jpg"
+          },
+          {
+            "order": 10,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/1/010.jpg"
+          },
+          {
+            "order": 11,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/1/011.jpg"
+          },
+          {
+            "order": 12,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/1/012.jpg"
+          },
+          {
+            "order": 13,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/1/013.jpg"
+          },
+          {
+            "order": 14,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/1/014.jpg"
+          },
+          {
+            "order": 15,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/1/015.jpg"
+          },
+          {
+            "order": 16,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/1/016.jpg"
+          },
+          {
+            "order": 17,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/1/017.jpg"
+          },
+          {
+            "order": 18,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/1/018.jpg"
+          },
+          {
+            "order": 19,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/1/019.jpg"
+          }
+        ],
+        "thumbnail": "https://image-comic.pstatic.net/webtoon/845002/1/thumbnail_202x120_3e0d0593-7877-4c4e-9ade-0d3897b0b2fb.jpg"
+      },
+      {
+        "id": "mj817nmnygovqjjy3vr",
+        "number": 2,
+        "title": "Chapitre 2",
+        "releaseDate": "2025-12-16T03:35:20.976Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/2/001.jpg"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/2/002.jpg"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/2/003.jpg"
+          },
+          {
+            "order": 4,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/2/004.jpg"
+          },
+          {
+            "order": 5,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/2/005.jpg"
+          },
+          {
+            "order": 6,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/2/006.jpg"
+          },
+          {
+            "order": 7,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/2/007.jpg"
+          },
+          {
+            "order": 8,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/2/008.jpg"
+          },
+          {
+            "order": 9,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/2/009.jpg"
+          },
+          {
+            "order": 10,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/2/010.jpg"
+          },
+          {
+            "order": 11,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/2/011.jpg"
+          },
+          {
+            "order": 12,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/2/012.jpg"
+          },
+          {
+            "order": 13,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/2/013.jpg"
+          },
+          {
+            "order": 14,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/2/014.jpg"
+          },
+          {
+            "order": 15,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/2/015.jpg"
+          },
+          {
+            "order": 16,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/2/016.jpg"
+          },
+          {
+            "order": 17,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/2/017.jpg"
+          }
+        ],
+        "thumbnail": "https://image-comic.pstatic.net/webtoon/845002/2/thumbnail_202x120_7ed84fcf-3481-4aa2-94da-4361ebe2d88e.jpg"
+      },
+      {
+        "id": "mj817nmn6bqg0kb7n5w",
+        "number": 3,
+        "title": "Chapitre 3",
+        "releaseDate": "2025-12-16T03:35:20.976Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/3/001.jpg"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/3/002.jpg"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/3/003.jpg"
+          },
+          {
+            "order": 4,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/3/004.jpg"
+          },
+          {
+            "order": 5,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/3/005.jpg"
+          },
+          {
+            "order": 6,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/3/006.jpg"
+          },
+          {
+            "order": 7,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/3/007.jpg"
+          },
+          {
+            "order": 8,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/3/008.jpg"
+          },
+          {
+            "order": 9,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/3/009.jpg"
+          },
+          {
+            "order": 10,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/3/010.jpg"
+          },
+          {
+            "order": 11,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/3/011.jpg"
+          },
+          {
+            "order": 12,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/3/012.jpg"
+          },
+          {
+            "order": 13,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/3/013.jpg"
+          },
+          {
+            "order": 14,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/3/014.jpg"
+          },
+          {
+            "order": 15,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/3/015.jpg"
+          },
+          {
+            "order": 16,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/3/016.jpg"
+          },
+          {
+            "order": 17,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/3/017.jpg"
+          }
+        ],
+        "thumbnail": "https://image-comic.pstatic.net/webtoon/845002/3/thumbnail_202x120_45bae1f5-3d2d-4112-adea-9672c2d13411.jpg"
+      },
+      {
+        "id": "mj817nmnanqku2lkdju",
+        "number": 4,
+        "title": "Chapitre 4",
+        "releaseDate": "2025-12-16T03:35:20.976Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/4/001.jpg"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/4/002.jpg"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/4/003.jpg"
+          },
+          {
+            "order": 4,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/4/004.jpg"
+          },
+          {
+            "order": 5,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/4/005.jpg"
+          },
+          {
+            "order": 6,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/4/006.jpg"
+          },
+          {
+            "order": 7,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/4/007.jpg"
+          },
+          {
+            "order": 8,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/4/008.jpg"
+          },
+          {
+            "order": 9,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/4/009.jpg"
+          },
+          {
+            "order": 10,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/4/010.jpg"
+          },
+          {
+            "order": 11,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/4/011.jpg"
+          },
+          {
+            "order": 12,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/4/012.jpg"
+          },
+          {
+            "order": 13,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/4/013.jpg"
+          },
+          {
+            "order": 14,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/4/014.jpg"
+          },
+          {
+            "order": 15,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/4/015.jpg"
+          },
+          {
+            "order": 16,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/4/016.jpg"
+          },
+          {
+            "order": 17,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/4/017.jpg"
+          },
+          {
+            "order": 18,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/4/018.jpg"
+          },
+          {
+            "order": 19,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/4/019.jpg"
+          },
+          {
+            "order": 20,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/4/020.jpg"
+          }
+        ],
+        "thumbnail": "https://image-comic.pstatic.net/webtoon/845002/4/thumbnail_202x120_5f39db29-df04-4113-bdf2-cfa084855d01.jpg"
+      },
+      {
+        "id": "mj817nmnk30tugfh10k",
+        "number": 5,
+        "title": "Chapitre 5",
+        "releaseDate": "2025-12-16T03:35:20.976Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/5/001.jpg"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/5/002.jpg"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/5/003.jpg"
+          },
+          {
+            "order": 4,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/5/004.jpg"
+          },
+          {
+            "order": 5,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/5/005.jpg"
+          },
+          {
+            "order": 6,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/5/006.jpg"
+          },
+          {
+            "order": 7,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/5/007.jpg"
+          },
+          {
+            "order": 8,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/5/008.jpg"
+          },
+          {
+            "order": 9,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/5/009.jpg"
+          },
+          {
+            "order": 10,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/5/010.jpg"
+          },
+          {
+            "order": 11,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/5/011.jpg"
+          },
+          {
+            "order": 12,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/5/012.jpg"
+          },
+          {
+            "order": 13,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/5/013.jpg"
+          },
+          {
+            "order": 14,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/5/014.jpg"
+          },
+          {
+            "order": 15,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/5/015.jpg"
+          },
+          {
+            "order": 16,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/5/016.jpg"
+          },
+          {
+            "order": 17,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/5/017.jpg"
+          }
+        ],
+        "thumbnail": "https://image-comic.pstatic.net/webtoon/845002/5/thumbnail_202x120_376fd3c3-7772-4056-aa29-655a60755061.jpg"
+      },
+      {
+        "id": "mj817nmn4623ihtaff",
+        "number": 6,
+        "title": "Chapitre 6",
+        "releaseDate": "2025-12-16T03:35:20.976Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/6/001.jpg"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/6/002.jpg"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/6/003.jpg"
+          },
+          {
+            "order": 4,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/6/004.jpg"
+          },
+          {
+            "order": 5,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/6/005.jpg"
+          },
+          {
+            "order": 6,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/6/006.jpg"
+          },
+          {
+            "order": 7,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/6/007.jpg"
+          },
+          {
+            "order": 8,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/6/008.jpg"
+          },
+          {
+            "order": 9,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/6/009.jpg"
+          },
+          {
+            "order": 10,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/6/010.jpg"
+          },
+          {
+            "order": 11,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/6/011.jpg"
+          },
+          {
+            "order": 12,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/6/012.jpg"
+          },
+          {
+            "order": 13,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/6/013.jpg"
+          },
+          {
+            "order": 14,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/6/014.jpg"
+          },
+          {
+            "order": 15,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/6/015.jpg"
+          },
+          {
+            "order": 16,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/6/016.jpg"
+          },
+          {
+            "order": 17,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/6/017.jpg"
+          },
+          {
+            "order": 18,
+            "url": "/uploads/mangas/the-demon-king-overrun-by-heroes/chapters/6/018.jpg"
+          }
+        ],
+        "thumbnail": "https://image-comic.pstatic.net/webtoon/845002/6/thumbnail_202x120_e2cb0e1f-f217-4ced-ab04-0227797ada0c.jpg"
+      }
+    ],
+    "createdAt": "2025-12-16T03:37:20.735Z",
+    "updatedAt": "2025-12-17T23:33:29.938Z",
+    "naverSourceUrl": "https://comic.naver.com/webtoon/list?titleId=845002&tab=fri",
+    "themeColor": "#9E251E"
+  },
+  {
+    "id": "mj8xbyxy3ipamy9evj",
+    "slug": "solo-leveling-rag",
+    "title": "Solo Leveling Rag",
+    "description": "Le mec trop fort",
+    "cover": "/uploads/mangas/solo-leveling-rag/cover.webp",
+    "banner": "/uploads/mangas/solo-leveling-rag/banner.jpg",
+    "type": "webtoon",
+    "status": "ongoing",
+    "author": "REDICE",
+    "artist": "REDCIE",
+    "genres": [
+      "Action",
+      "Aventure",
+      "Fantasy"
+    ],
+    "chapters": [
+      {
+        "number": 1,
+        "title": "Chapitre 1",
+        "releaseDate": "2025-12-16T18:40:27.727Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/solo-leveling-rag/chapters/1/001.jpg"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/solo-leveling-rag/chapters/1/002.jpg"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/solo-leveling-rag/chapters/1/003.jpg"
+          },
+          {
+            "order": 4,
+            "url": "/uploads/mangas/solo-leveling-rag/chapters/1/007.jpg"
+          },
+          {
+            "order": 5,
+            "url": "/uploads/mangas/solo-leveling-rag/chapters/1/004.jpg"
+          },
+          {
+            "order": 6,
+            "url": "/uploads/mangas/solo-leveling-rag/chapters/1/006.jpg"
+          },
+          {
+            "order": 7,
+            "url": "/uploads/mangas/solo-leveling-rag/chapters/1/005.jpg"
+          }
+        ],
+        "thumbnail": "/uploads/mangas/solo-leveling-rag/thumbnails/001.jpg"
+      }
+    ],
+    "views": 0,
+    "createdAt": "2025-12-16T18:36:29.734Z",
+    "updatedAt": "2025-12-16T18:41:40.137Z",
+    "naverSourceUrl": "https://comic.naver.com/webtoon/list?titleId=845026"
+  },
+  {
+    "id": "mjaogazskywu5lvnx1",
+    "slug": "testtt",
+    "title": "The Regressed Genius Player’s Legendary Weapon Creation",
+    "description": "hghg",
+    "cover": "/uploads/mangas/testtt/cover.webp",
+    "type": "webtoon",
+    "status": "ongoing",
+    "author": "tt",
+    "artist": "tt",
+    "genres": [
+      "Aventure",
+      "Sports"
+    ],
+    "chapters": [
+      {
+        "number": 1,
+        "title": "Chapitre 1",
+        "releaseDate": "2025-12-18T00:03:45.942Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/1/001.webp"
+          }
+        ],
+        "thumbnail": "https://image-comic.pstatic.net/webtoon/774044/1/thumbnail_202x120_b7b02972-7bc2-474d-872e-d3f5ee6a39bd.jpg"
+      },
+      {
+        "number": 2,
+        "title": "Chapitre 2",
+        "releaseDate": "2025-10-31T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/2/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/2/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/2/003.webp"
+          }
+        ],
+        "thumbnail": "https://image-comic.pstatic.net/webtoon/774044/2/thumbnail_202x120_d17a591f-6d30-4391-83ec-71f3148d6b92.jpg"
+      },
+      {
+        "number": 3,
+        "title": "Chapitre 3",
+        "releaseDate": "2025-11-01T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/3/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/3/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/3/003.webp"
+          }
+        ],
+        "thumbnail": "https://image-comic.pstatic.net/webtoon/774044/3/thumbnail_202x120_65719026-4ce4-4c27-acfb-d4c35eb66549.jpg"
+      },
+      {
+        "number": 4,
+        "title": "Chapitre 4",
+        "releaseDate": "2025-11-02T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/4/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/4/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/4/003.webp"
+          }
+        ],
+        "thumbnail": "https://image-comic.pstatic.net/webtoon/774044/4/thumbnail_202x120_3fb9e020-95f1-4c96-89bf-feb5f0cef804.jpg"
+      },
+      {
+        "number": 5,
+        "title": "Chapitre 5",
+        "releaseDate": "2025-11-03T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/5/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/5/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/5/003.webp"
+          }
+        ],
+        "thumbnail": "https://image-comic.pstatic.net/webtoon/774044/5/thumbnail_202x120_cefe2451-a8bf-4e12-99de-99975820c421.jpg"
+      },
+      {
+        "number": 6,
+        "title": "Chapitre 6",
+        "releaseDate": "2025-11-04T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/6/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/6/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/6/003.webp"
+          }
+        ],
+        "thumbnail": "https://image-comic.pstatic.net/webtoon/774044/6/thumbnail_202x120_53b6bee6-de21-4627-af44-d6639bb8bd80.jpg"
+      },
+      {
+        "number": 7,
+        "title": "Chapitre 7",
+        "releaseDate": "2025-11-05T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/7/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/7/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/7/003.webp"
+          }
+        ],
+        "thumbnail": "https://image-comic.pstatic.net/webtoon/774044/7/thumbnail_202x120_d02dc04c-5bdf-4842-ac95-1618a4e44762.jpg"
+      },
+      {
+        "number": 8,
+        "title": "Chapitre 8",
+        "releaseDate": "2025-11-06T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/8/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/8/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/8/003.webp"
+          }
+        ],
+        "thumbnail": "https://image-comic.pstatic.net/webtoon/774044/8/thumbnail_202x120_016932ff-4197-4fce-893d-2e3fc7ce34d6.jpg"
+      },
+      {
+        "number": 9,
+        "title": "Chapitre 9",
+        "releaseDate": "2025-11-07T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/9/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/9/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/9/003.webp"
+          }
+        ],
+        "thumbnail": "https://image-comic.pstatic.net/webtoon/774044/9/thumbnail_202x120_e86a2e54-0b47-41a5-a79a-4c67e627c8ba.jpg"
+      },
+      {
+        "number": 10,
+        "title": "Chapitre 10",
+        "releaseDate": "2025-11-08T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/10/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/10/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/10/003.webp"
+          }
+        ],
+        "thumbnail": "https://image-comic.pstatic.net/webtoon/774044/10/thumbnail_202x120_144bb361-e740-4152-9b81-dd27e5549d52.jpg"
+      },
+      {
+        "number": 11,
+        "title": "Chapitre 11",
+        "releaseDate": "2025-11-09T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/11/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/11/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/11/003.webp"
+          }
+        ],
+        "thumbnail": "https://image-comic.pstatic.net/webtoon/774044/11/thumbnail_202x120_a94e75d9-8172-4f62-848d-d7c2f0525312.jpg"
+      },
+      {
+        "number": 12,
+        "title": "Chapitre 12",
+        "releaseDate": "2025-11-10T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/12/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/12/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/12/003.webp"
+          }
+        ],
+        "thumbnail": "https://image-comic.pstatic.net/webtoon/774044/12/thumbnail_202x120_5ac5afee-7dac-449a-bf70-bf415328cd1e.jpg"
+      },
+      {
+        "number": 13,
+        "title": "Chapitre 13",
+        "releaseDate": "2025-11-11T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/13/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/13/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/13/003.webp"
+          }
+        ],
+        "thumbnail": "https://image-comic.pstatic.net/webtoon/774044/13/thumbnail_202x120_525d852f-4645-49b5-92a3-e42651c57010.jpg"
+      },
+      {
+        "number": 14,
+        "title": "Chapitre 14",
+        "releaseDate": "2025-11-12T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/14/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/14/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/14/003.webp"
+          }
+        ],
+        "thumbnail": "https://image-comic.pstatic.net/webtoon/774044/14/thumbnail_202x120_cf9bdc6a-fd45-4ccc-bf2e-26db4af0cfdd.jpg"
+      },
+      {
+        "number": 15,
+        "title": "Chapitre 15",
+        "releaseDate": "2025-11-13T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/15/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/15/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/15/003.webp"
+          }
+        ],
+        "thumbnail": "https://image-comic.pstatic.net/webtoon/774044/15/thumbnail_202x120_e1cdf601-bed2-4655-b946-34e0e1f6fa81.jpg"
+      },
+      {
+        "number": 16,
+        "title": "Chapitre 16",
+        "releaseDate": "2025-11-14T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/16/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/16/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/16/003.webp"
+          }
+        ],
+        "thumbnail": "https://image-comic.pstatic.net/webtoon/774044/16/thumbnail_202x120_42015994-f6d1-43b7-9b82-30fd88739be8.jpg"
+      },
+      {
+        "number": 17,
+        "title": "Chapitre 17",
+        "releaseDate": "2025-11-15T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/17/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/17/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/17/003.webp"
+          }
+        ],
+        "thumbnail": "https://image-comic.pstatic.net/webtoon/774044/17/thumbnail_202x120_40ed01b5-2b55-4780-a4fb-419fce1e0bd0.jpg"
+      },
+      {
+        "number": 18,
+        "title": "Chapitre 18",
+        "releaseDate": "2025-11-16T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/18/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/18/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/18/003.webp"
+          }
+        ],
+        "thumbnail": "https://image-comic.pstatic.net/webtoon/774044/18/thumbnail_202x120_f2f8fba0-f005-4f72-9511-9546606bc720.jpg"
+      },
+      {
+        "number": 19,
+        "title": "Chapitre 19",
+        "releaseDate": "2025-11-17T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/19/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/19/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/19/003.webp"
+          }
+        ],
+        "thumbnail": "https://image-comic.pstatic.net/webtoon/774044/19/thumbnail_202x120_3aaa6168-a317-4a76-bf2c-d0bf11618313.jpg"
+      },
+      {
+        "number": 20,
+        "title": "Chapitre 20",
+        "releaseDate": "2025-11-18T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/20/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/20/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/20/003.webp"
+          }
+        ],
+        "thumbnail": "https://image-comic.pstatic.net/webtoon/774044/20/thumbnail_202x120_32b77ff3-b5ef-4f32-a85c-b46d9fb61a48.jpg"
+      },
+      {
+        "number": 21,
+        "title": "Chapitre 21",
+        "releaseDate": "2025-11-19T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/21/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/21/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/21/003.webp"
+          }
+        ]
+      },
+      {
+        "number": 22,
+        "title": "Chapitre 22",
+        "releaseDate": "2025-11-20T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/22/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/22/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/22/003.webp"
+          }
+        ]
+      },
+      {
+        "number": 23,
+        "title": "Chapitre 23",
+        "releaseDate": "2025-11-21T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/23/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/23/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/23/003.webp"
+          }
+        ]
+      },
+      {
+        "number": 24,
+        "title": "Chapitre 24",
+        "releaseDate": "2025-11-22T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/24/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/24/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/24/003.webp"
+          }
+        ]
+      },
+      {
+        "number": 25,
+        "title": "Chapitre 25",
+        "releaseDate": "2025-11-23T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/25/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/25/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/25/003.webp"
+          }
+        ]
+      },
+      {
+        "number": 26,
+        "title": "Chapitre 26",
+        "releaseDate": "2025-11-24T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/26/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/26/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/26/003.webp"
+          }
+        ]
+      },
+      {
+        "number": 27,
+        "title": "Chapitre 27",
+        "releaseDate": "2025-11-25T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/27/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/27/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/27/003.webp"
+          }
+        ]
+      },
+      {
+        "number": 28,
+        "title": "Chapitre 28",
+        "releaseDate": "2025-11-26T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/28/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/28/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/28/003.webp"
+          }
+        ]
+      },
+      {
+        "number": 29,
+        "title": "Chapitre 29",
+        "releaseDate": "2025-11-27T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/29/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/29/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/29/003.webp"
+          }
+        ]
+      },
+      {
+        "number": 30,
+        "title": "Chapitre 30",
+        "releaseDate": "2025-11-28T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/30/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/30/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/30/003.webp"
+          }
+        ]
+      },
+      {
+        "number": 31,
+        "title": "Chapitre 31",
+        "releaseDate": "2025-11-29T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/31/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/31/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/31/003.webp"
+          }
+        ]
+      },
+      {
+        "number": 32,
+        "title": "Chapitre 32",
+        "releaseDate": "2025-11-30T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/32/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/32/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/32/003.webp"
+          }
+        ]
+      },
+      {
+        "number": 33,
+        "title": "Chapitre 33",
+        "releaseDate": "2025-12-01T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/33/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/33/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/33/003.webp"
+          }
+        ]
+      },
+      {
+        "number": 34,
+        "title": "Chapitre 34",
+        "releaseDate": "2025-12-02T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/34/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/34/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/34/003.webp"
+          }
+        ]
+      },
+      {
+        "number": 35,
+        "title": "Chapitre 35",
+        "releaseDate": "2025-12-03T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/35/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/35/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/35/003.webp"
+          }
+        ]
+      },
+      {
+        "number": 36,
+        "title": "Chapitre 36",
+        "releaseDate": "2025-12-04T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/36/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/36/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/36/003.webp"
+          }
+        ]
+      },
+      {
+        "number": 37,
+        "title": "Chapitre 37",
+        "releaseDate": "2025-12-05T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/37/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/37/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/37/003.webp"
+          }
+        ]
+      },
+      {
+        "number": 38,
+        "title": "Chapitre 38",
+        "releaseDate": "2025-12-06T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/38/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/38/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/38/003.webp"
+          }
+        ]
+      },
+      {
+        "number": 39,
+        "title": "Chapitre 39",
+        "releaseDate": "2025-12-07T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/39/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/39/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/39/003.webp"
+          }
+        ]
+      },
+      {
+        "number": 40,
+        "title": "Chapitre 40",
+        "releaseDate": "2025-12-08T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/40/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/40/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/40/003.webp"
+          }
+        ]
+      },
+      {
+        "number": 41,
+        "title": "Chapitre 41",
+        "releaseDate": "2025-12-09T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/41/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/41/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/41/003.webp"
+          }
+        ]
+      },
+      {
+        "number": 42,
+        "title": "Chapitre 42",
+        "releaseDate": "2025-12-10T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/42/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/42/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/42/003.webp"
+          }
+        ]
+      },
+      {
+        "number": 43,
+        "title": "Chapitre 43",
+        "releaseDate": "2025-12-11T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/43/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/43/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/43/003.webp"
+          }
+        ]
+      },
+      {
+        "number": 44,
+        "title": "Chapitre 44",
+        "releaseDate": "2025-12-12T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/44/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/44/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/44/003.webp"
+          }
+        ]
+      },
+      {
+        "number": 45,
+        "title": "Chapitre 45",
+        "releaseDate": "2025-12-13T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/45/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/45/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/45/003.webp"
+          }
+        ]
+      },
+      {
+        "number": 46,
+        "title": "Chapitre 46",
+        "releaseDate": "2025-12-14T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/46/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/46/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/46/003.webp"
+          }
+        ]
+      },
+      {
+        "number": 47,
+        "title": "Chapitre 47",
+        "releaseDate": "2025-12-15T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/47/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/47/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/47/003.webp"
+          }
+        ]
+      },
+      {
+        "number": 48,
+        "title": "Chapitre 48",
+        "releaseDate": "2025-12-16T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/48/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/48/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/48/003.webp"
+          }
+        ]
+      },
+      {
+        "number": 49,
+        "title": "Chapitre 49",
+        "releaseDate": "2025-12-17T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/49/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/49/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/49/003.webp"
+          }
+        ]
+      },
+      {
+        "number": 50,
+        "title": "Chapitre 50",
+        "releaseDate": "2025-12-18T00:27:24.533Z",
+        "images": [
+          {
+            "order": 1,
+            "url": "/uploads/mangas/testtt/chapters/50/001.webp"
+          },
+          {
+            "order": 2,
+            "url": "/uploads/mangas/testtt/chapters/50/002.webp"
+          },
+          {
+            "order": 3,
+            "url": "/uploads/mangas/testtt/chapters/50/003.webp"
+          }
+        ]
+      }
+    ],
+    "views": 0,
+    "createdAt": "2025-12-18T00:03:27.784Z",
+    "updatedAt": "2025-12-18T01:26:08.110Z",
+    "themeColor": "#3A80A3",
+    "naverSourceUrl": "https://comic.naver.com/webtoon/list?titleId=774044"
+  }
+]
